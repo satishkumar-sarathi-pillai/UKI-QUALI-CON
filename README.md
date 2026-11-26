@@ -116,8 +116,10 @@ UKIQC-1 summary.
 - Parent/child links are not returned by `read_jira_issue`. Check them in the Jira UI.
 
 ### If your MCP will not connect
-Do not worry. Open the tickets in your browser, paste the text into your prompts, and follow
-along. Everything after Step 3 of the live session works without MCP.
+Do not worry. The four tickets are saved in the [`requirements/`](requirements/) folder
+(`UKIQC-1.md` to `UKIQC-4.md`). In any prompt, replace "Using the Jira MCP server, read UKIQC-1"
+with "Read requirements/UKIQC-1.md" and carry on. Everything after Step 3 of the live session
+works without MCP. The files are a snapshot of Jira, which stays the source of truth.
 
 ---
 
@@ -207,6 +209,7 @@ Bob will not create a Jira issue unless you explicitly tell it to.
 ```
 playwright.config.js              headed Chromium, slowMo, HTML report, video on
 tests/checkout-calculation.spec.js  reference tests (UKIQC-2 and UKIQC-3)
+requirements/                     fallback copy of UKIQC-1 to UKIQC-4 (use if MCP will not connect)
 package.json                      Playwright 1.65.1
 ```
 
